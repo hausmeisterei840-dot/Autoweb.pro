@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "version": "2026.12.0-entwurf",
+  "stand": "2026-12-04",
+  "zweck": "Einzige Quelle für Leistungen, Pakete, Branchen und Modulstatus von AutoWeb.pro (Einstieg in AUTO DS). Website-Vorschau, Projektentwurf und spätere Angebote lesen nur aus dieser Datei.",
+  "regeln": [
+    "Buchbar ist nur, was den Status 'verfuegbar' hat.",
+    "Pilot und In Entwicklung dürfen vorgemerkt werden, sind aber nicht Teil eines Angebots.",
+    "Preise erscheinen erst, wenn preise.status auf 'bestaetigt' steht.",
+    "Keine Referenznamen, Zeitersparnisse oder Verfügbarkeitsversprechen ohne schriftliche Bestätigung.",
+    "Jede Änderung erhöht 'version' und wird in 'aenderungen' vermerkt."
+  ],
+  "aenderungen": [
+    { "version": "2026.12.0-entwurf", "datum": "2026-12-04", "text": "Erster Katalog für die private Vorschau. Status nach Gesamtkonzept und Live-Seite, von Deniz noch zu bestätigen." }
+  ],
+
+  "status": {
+    "verfuegbar":     { "label": "Verfügbar",      "buchbar": true,  "vormerkbar": false, "text": "In echten Projekten umgesetzt. Kann heute Teil Ihres Projekts sein." },
+    "pilot":          { "label": "Pilot",          "buchbar": false, "vormerkbar": true,  "text": "Läuft mit einem ersten Betrieb. Sie können Interesse vormerken; Umfang und Start klären wir einzeln." },
+    "in_entwicklung": { "label": "In Entwicklung", "buchbar": false, "vormerkbar": true,  "text": "Wird gerade gebaut. Vormerken möglich, noch kein Starttermin." },
+    "auf_anfrage":    { "label": "Auf Anfrage",    "buchbar": false, "vormerkbar": true,  "text": "Wird für jeden Betrieb einzeln geprüft, bevor wir etwas zusagen." },
+    "vision":         { "label": "Vision",         "buchbar": false, "vormerkbar": false, "text": "Zielbild von AUTO DS. Noch nicht in Arbeit, nur zur Orientierung." }
+  },
+
+  "preise": {
+    "status": "unbestaetigt",
+    "anzeige": "Preis folgt nach Prüfung Ihres Entwurfs",
+    "hinweis": "In dieser Vorschau stehen bewusst keine Preise. Die Preisliste wird mit Deniz abgestimmt und erst dann hier eingetragen.",
+    "intern": "Auf autoweb.pro und in früheren Vorschauen stehen unterschiedliche Preise (z. B. 499 €/500 € Einstieg, 19 €/99 € Pflege). Vor Livegang eine Liste beschließen."
+  },
+
+  "module": [
+    { "id": "website",       "name": "Website, fürs Handy gebaut",            "kurz": "Ihr Auftritt mit Startseite, Leistungen, Kontakt und Anfahrt. Schnell auf Handy und Desktop.", "status": "verfuegbar", "gruppe": "auftritt", "nachweis_intern": "Mehrere Kundenprojekte live" },
+    { "id": "anfrage",       "name": "Anfrageformular mit E-Mail-Eingang",   "kurz": "Anfragen kommen geordnet per E-Mail an, mit allen Angaben auf einen Blick.", "status": "verfuegbar", "gruppe": "auftritt", "nachweis_intern": "In allen Kundenprojekten" },
+    { "id": "leistungsliste","name": "Leistungs-, Preis- oder Speisekarte",  "kurz": "Ihre Leistungen oder Gerichte als eigene, leicht änderbare Seite. Die Preise legen Sie fest.", "status": "verfuegbar", "gruppe": "auftritt", "nachweis_intern": "Gastro- und Beauty-Projekt" },
+    { "id": "rechtstexte",   "name": "Impressum und Datenschutz einbinden",  "kurz": "Die Seiten werden eingebaut und verlinkt. Die Texte selbst stellen Sie oder ein Generator bereit; das ist keine Rechtsberatung.", "status": "verfuegbar", "gruppe": "auftritt", "nachweis_intern": "Standard in allen Projekten" },
+    { "id": "google_profil", "name": "Google-Unternehmensprofil einrichten", "kurz": "Öffnungszeiten, Fotos, Link zur Website. Platzierungen kann niemand garantieren.", "status": "verfuegbar", "gruppe": "gefunden", "nachweis_intern": "Laut Gesamtkonzept laufend" },
+    { "id": "lokale_seo",    "name": "Lokale Grundoptimierung",              "kurz": "Saubere Technik, Seitentitel und Inhalte für Ihre Stadt. Ohne Ranking-Versprechen.", "status": "verfuegbar", "gruppe": "gefunden", "nachweis_intern": "Laut Gesamtkonzept laufend" },
+    { "id": "terminanfrage", "name": "Terminanfrage mit Bestätigungsmails",  "kurz": "Kunden fragen einen Termin an, beide Seiten bekommen eine Bestätigung. Sie sagen zu oder schlagen eine andere Zeit vor.", "status": "verfuegbar", "gruppe": "ablauf", "nachweis_intern": "Beauty-Projekt live" },
+    { "id": "mehrsprachig",  "name": "Zweite Sprache",                       "kurz": "Die Website zusätzlich in einer zweiten Sprache. Übersetzungen liefern Sie oder wir stimmen sie mit Ihnen ab.", "status": "verfuegbar", "gruppe": "auftritt", "nachweis_intern": "Vereinsprojekt deutsch/türkisch" },
+    { "id": "bestellung",    "name": "Online-Bestellung mit Admin-Bereich",  "kurz": "Speisekarte zum Bestellen, Abholung oder Lieferung, Bestellungen in einem eigenen Bereich verwalten.", "status": "verfuegbar", "gruppe": "ablauf", "nachweis_intern": "Gastro-Projekt live; Umfang je Betrieb nach Entwurf" },
+    { "id": "pflege",        "name": "Laufende Pflege",                      "kurz": "Wir ändern Texte, Bilder und Öffnungszeiten für Sie, wenn sich etwas ändert.", "status": "verfuegbar", "gruppe": "betrieb", "nachweis_intern": "Angebot auf autoweb.pro; Umfang/Preis noch abzustimmen" },
+
+    { "id": "drive_os",      "name": "DRIVE OS – Fahrschul-Software",        "kurz": "Anmeldung, Schülerakte, Fahrstunden planen, Ausbildungsstand und Lernsystem an einem Ort.", "status": "pilot", "gruppe": "branche", "nachweis_intern": "Pilot mit einer Fahrschule" },
+
+    { "id": "posteingang",   "name": "Gemeinsamer Posteingang",              "kurz": "E-Mail, Formular und Nachrichten an einer Stelle, sortiert nach Anliegen.", "status": "in_entwicklung", "gruppe": "buero" },
+    { "id": "ki_telefon",    "name": "KI-Telefonassistent",                  "kurz": "Nimmt Anrufe an, wenn niemand Zeit hat, und schreibt das Anliegen auf. Wird über einen spezialisierten Anbieter angebunden.", "status": "in_entwicklung", "gruppe": "buero" },
+    { "id": "beleg_scan",    "name": "Beleg-Scan fürs Steuerbüro",           "kurz": "Belege fotografieren, wir ordnen sie und stellen sie für Ihr Steuerbüro zusammen.", "status": "in_entwicklung", "gruppe": "buero" },
+    { "id": "monatsbericht", "name": "Monatsbericht",                        "kurz": "Einmal im Monat: Anfragen, Termine und Bestellungen in einer kurzen Übersicht.", "status": "in_entwicklung", "gruppe": "buero" },
+    { "id": "betriebsleiter","name": "Betriebsleiter per WhatsApp",          "kurz": "Kurze Fragen und Freigaben per Nachricht, statt sich in Programme einzuloggen.", "status": "in_entwicklung", "gruppe": "buero" },
+
+    { "id": "zahlung",       "name": "Online-Zahlung",                       "kurz": "Zahlung direkt beim Bestellen oder Anmelden über einen Zahlungsanbieter.", "status": "auf_anfrage", "gruppe": "ablauf", "nachweis_intern": "Im Vereinsprojekt für Mitgliedschaften umgesetzt" },
+    { "id": "kasse",         "name": "Kassenanbindung",                      "kurz": "Verbindung zu Ihrer Kasse, damit Bestellungen und Umsätze zusammenpassen.", "status": "auf_anfrage", "gruppe": "ablauf", "nachweis_intern": "Einzelprojekt (Zettle)" },
+    { "id": "treuepunkte",   "name": "Treuepunkte",                          "kurz": "Stammkunden sammeln Punkte bei Online-Bestellungen.", "status": "auf_anfrage", "gruppe": "ablauf", "nachweis_intern": "Einzelprojekt; Kassenkunden noch nicht abgedeckt" },
+
+    { "id": "bewertungsbitte","name": "Bewertungsbitte nach dem Besuch",     "kurz": "Nach einem Termin eine freundliche Bitte um eine Google-Bewertung.", "status": "vision", "gruppe": "gefunden" },
+    { "id": "schichtplan",   "name": "Schichtplan",                          "kurz": "Wer arbeitet wann, mit Tausch und Urlaub.", "status": "vision", "gruppe": "buero" }
+  ],
+
+  "bedarfe": [
+    {
+      "id": "website",
+      "titel": "Website",
+      "satz": "Ich will gefunden werden und Anfragen bekommen.",
+      "text": "Ein Auftritt, über den Kunden Sie finden, verstehen, was Sie anbieten, und direkt anfragen.",
+      "bild": "assets/img/factory.webp",
+      "art": "pakete",
+      "status": "verfuegbar"
+    },
+    {
+      "id": "buero",
+      "titel": "Büroarbeit automatisieren",
+      "satz": "Ich will weniger Telefon, Zettel und Nacharbeit.",
+      "text": "Heute buchbar sind die Abläufe rund um Ihre Website: Terminanfragen mit Bestätigung, geordnete Anfragen, Online-Bestellung. Posteingang, Telefonassistent und Beleg-Scan sind in Entwicklung und können vorgemerkt werden.",
+      "bild": "assets/img/station.webp",
+      "art": "pakete",
+      "status": "verfuegbar",
+      "schwerpunkt": ["terminanfrage", "anfrage", "bestellung", "posteingang", "ki_telefon", "beleg_scan", "monatsbericht"]
+    },
+    {
+      "id": "daten",
+      "titel": "Datenarbeit abgeben",
+      "satz": "Ich will Erfassen, Abtippen und Sortieren abgeben.",
+      "text": "Wiederkehrende Datenarbeit übernehmen wir als Dienstleistung. Wir prüfen jeden Auftrag einzeln, starten mit einer Probe und klären Datenschutz schriftlich, bevor echte Daten fließen.",
+      "bild": "assets/img/customer.webp",
+      "art": "bpo",
+      "status": "auf_anfrage"
+    }
+  ],
+
+  "pakete": [
+    {
+      "id": "klein",
+      "name": "Klein",
+      "fuer": "Für Betriebe, die vor allem gefunden werden und Anfragen bekommen wollen.",
+      "enthalten": ["website", "anfrage", "rechtstexte", "google_profil"],
+      "umfang": "Kompakter Auftritt: eine Startseite mit den wichtigsten Abschnitten."
+    },
+    {
+      "id": "mittel",
+      "name": "Mittel",
+      "fuer": "Für Betriebe mit mehreren Leistungen, die Termine oder Reservierungen online annehmen wollen.",
+      "enthalten": ["website", "anfrage", "rechtstexte", "google_profil", "leistungsliste", "terminanfrage", "lokale_seo"],
+      "umfang": "Mehrere Seiten, eigene Leistungs- oder Speisekarte, Terminanfrage."
+    },
+    {
+      "id": "gross",
+      "name": "Groß",
+      "fuer": "Für Betriebe, die einen Ablauf ganz online abbilden wollen, etwa Bestellungen.",
+      "enthalten": ["website", "anfrage", "rechtstexte", "google_profil", "leistungsliste", "terminanfrage", "lokale_seo", "bestellung"],
+      "umfang": "Alles aus Mittel plus ein Ablauf-Modul mit eigenem Verwaltungsbereich. Heute verfügbar: Online-Bestellung. Andere Abläufe prüfen wir im Entwurf."
+    }
+  ],
+
+  "extras": ["pflege", "mehrsprachig", "bestellung", "ki_telefon", "posteingang", "beleg_scan", "monatsbericht", "betriebsleiter", "drive_os", "zahlung", "kasse", "treuepunkte", "bewertungsbitte"],
+
+  "muster": [
+    { "id": "anfrage",   "name": "Anfrage-Muster",  "text": "Formular → geordnete E-Mail → Sie antworten.", "module": ["anfrage"] },
+    { "id": "termin",    "name": "Termin-Muster",   "text": "Wunschzeit anfragen → Bestätigung an beide Seiten → Sie sagen zu oder schlagen um.", "module": ["terminanfrage"] },
+    { "id": "katalog",   "name": "Katalog-Muster",  "text": "Leistungen, Preise oder Gerichte als eine Liste, die überall gleich gepflegt wird.", "module": ["leistungsliste"] },
+    { "id": "bestellung","name": "Bestell-Muster",  "text": "Aus dem Katalog bestellen → Bestellung im Verwaltungsbereich → Abholung oder Lieferung.", "module": ["bestellung"] },
+    { "id": "akte",      "name": "Akten-Muster",    "text": "Eine Person oder ein Vorgang mit Verlauf, Dokumenten und nächstem Schritt.", "module": ["drive_os"] }
+  ],
+
+  "branchen": [
+    {
+      "id": "fahrschule",
+      "name": "Fahrschule",
+      "rolle": "pilot",
+      "rolleText": "Pilot mit DRIVE OS",
+      "bild": "assets/img/city-fahrschule.webp",
+      "kurz": "Website und Anmeldung sind verfügbar. Die Fahrschul-Software DRIVE OS läuft als Pilot mit einer Fahrschule.",
+      "empfohlenesPaket": "mittel",
+      "vorgemerkt": ["drive_os"],
+      "ablaeufe": [
+        {
+          "titel": "Neue Fahrschülerin meldet sich an",
+          "schritte": ["Sie wählt auf der Website ihre Führerscheinklasse.", "Sie füllt das Anmeldeformular aus.", "Die Fahrschule bekommt alle Angaben geordnet per E-Mail.", "Die Fahrschule meldet sich mit dem nächsten Schritt."],
+          "module": ["website", "anfrage"],
+          "muster": "anfrage",
+          "wiederverwendet": "Dasselbe Anfrage-Muster wie die Reservierung in der Gastro und die Anfrage beim Friseur."
+        },
+        {
+          "titel": "Termin für Beratung oder Theorie anfragen",
+          "schritte": ["Interessent wählt eine Wunschzeit.", "Beide bekommen eine Bestätigungsmail.", "Die Fahrschule sagt zu oder schlägt eine andere Zeit vor."],
+          "module": ["terminanfrage"],
+          "muster": "termin",
+          "wiederverwendet": "Identisch mit der Terminanfrage beim Friseur und der Tischreservierung in der Gastro."
+        },
+        {
+          "titel": "Fahrstunden planen und Ausbildungsstand führen",
+          "schritte": ["Jeder Schüler hat eine Akte.", "Fahrstunden werden geplant und abgehakt.", "Lernstand und nächste Schritte sind sichtbar."],
+          "module": ["drive_os"],
+          "muster": "akte",
+          "wiederverwendet": "Fahrschul-spezifisch. Das Akten-Muster ist als Grundlage für weitere Branchen gedacht (Roadmap)."
+        }
+      ]
+    },
+    {
+      "id": "gastro",
+      "name": "Gastronomie",
+      "rolle": "vorlage",
+      "rolleText": "Vorlage, mit oder ohne Bestellmodul",
+      "bild": "assets/img/city-restaurant.webp",
+      "kurz": "Zwei Varianten: Auftritt mit Speisekarte und Reservierung, oder zusätzlich mit eigener Online-Bestellung.",
+      "empfohlenesPaket": "mittel",
+      "varianten": [
+        { "id": "ohne", "name": "Ohne Bestellmodul", "paket": "mittel", "text": "Speisekarte, Öffnungszeiten, Tischreservierung als Anfrage." },
+        { "id": "mit",  "name": "Mit Bestellmodul",  "paket": "gross",  "text": "Zusätzlich Online-Bestellung zur Abholung oder Lieferung mit eigenem Verwaltungsbereich." }
+      ],
+      "ablaeufe": [
+        {
+          "titel": "Speisekarte und Öffnungszeiten aktuell halten",
+          "schritte": ["Die Karte steht als eigene Seite.", "Ändert sich ein Gericht oder Preis, wird es an einer Stelle angepasst.", "Website und Google-Profil zeigen dieselben Öffnungszeiten."],
+          "module": ["leistungsliste", "google_profil", "pflege"],
+          "muster": "katalog",
+          "wiederverwendet": "Dasselbe Katalog-Muster wie die Preisliste beim Friseur."
+        },
+        {
+          "titel": "Tisch reservieren",
+          "schritte": ["Gast wählt Datum, Uhrzeit und Personenzahl.", "Gast und Restaurant bekommen eine Bestätigungsmail.", "Das Restaurant sagt zu oder schlägt um."],
+          "module": ["terminanfrage"],
+          "muster": "termin",
+          "wiederverwendet": "Identisch mit der Terminanfrage beim Friseur und in der Fahrschule."
+        },
+        {
+          "titel": "Bestellung zur Abholung oder Lieferung",
+          "variante": "mit",
+          "schritte": ["Gast bestellt aus der Speisekarte.", "Die Bestellung erscheint im Verwaltungsbereich.", "Das Restaurant bestätigt und bereitet vor."],
+          "module": ["bestellung"],
+          "muster": "bestellung",
+          "wiederverwendet": "Baut auf dem Katalog-Muster auf. Für den Einzelhandel vorgesehen (Roadmap)."
+        }
+      ]
+    },
+    {
+      "id": "friseur",
+      "name": "Friseur & Beauty",
+      "rolle": "vorlage",
+      "rolleText": "Vorlage",
+      "bild": "assets/img/city-friseur.webp",
+      "kurz": "Leistungen mit Dauer und Preis, Terminanfrage mit Bestätigung an Kundin und Salon.",
+      "empfohlenesPaket": "mittel",
+      "ablaeufe": [
+        {
+          "titel": "Leistungen mit Dauer und Preis zeigen",
+          "schritte": ["Jede Leistung steht mit Dauer und Ihrem Preis in einer Liste.", "Änderungen passieren an einer Stelle."],
+          "module": ["leistungsliste"],
+          "muster": "katalog",
+          "wiederverwendet": "Dasselbe Katalog-Muster wie die Speisekarte in der Gastro."
+        },
+        {
+          "titel": "Termin anfragen und bestätigen",
+          "schritte": ["Kundin wählt Leistung und Wunschzeit.", "Kundin und Salon bekommen eine Bestätigungsmail.", "Der Salon sagt zu oder schlägt eine andere Zeit vor."],
+          "module": ["terminanfrage"],
+          "muster": "termin",
+          "wiederverwendet": "Identisch mit der Tischreservierung und der Beratungsanfrage der Fahrschule."
+        },
+        {
+          "titel": "Nach dem Termin um eine Bewertung bitten",
+          "schritte": ["Am Tag nach dem Termin geht eine kurze Nachricht raus.", "Sie enthält den Link zum Google-Profil."],
+          "module": ["bewertungsbitte"],
+          "muster": "termin",
+          "wiederverwendet": "Noch nicht verfügbar (Vision). Würde an jedes Termin-Muster anschließen."
+        }
+      ]
+    }
+  ],
+
+  "andereBranche": {
+    "id": "andere",
+    "name": "Andere Branche",
+    "kurz": "Wir starten mit den Bausteinen, die alle Branchen teilen, und prüfen Branchen-Abläufe im Entwurf."
+  },
+
+  "bpo": {
+    "titel": "Datenarbeit als Dienstleistung",
+    "status": "auf_anfrage",
+    "arten": [
+      { "id": "belege",     "name": "Belege und Rechnungen erfassen" },
+      { "id": "listen",     "name": "Listen und Tabellen pflegen" },
+      { "id": "dokumente",  "name": "Papierakten digitalisieren und ordnen" },
+      { "id": "recherche",  "name": "Daten recherchieren und zusammenstellen" }
+    ],
+    "ablauf": ["Sie beschreiben die Aufgabe im Entwurf.", "Wir prüfen, ob und wie wir sie übernehmen können.", "Vor echten Daten: Vertrag zur Auftragsverarbeitung und eine kleine Probe mit Beispieldaten.", "Erst danach Umfang und Preis."],
+    "nichtInDieserVorschau": "Keine Datei-Uploads und keine echten Daten in dieser Vorschau."
+  },
+
+  "roadmap": {
+    "plattform": {
+      "titel": "AUTO DS – die größere Plattform",
+      "status": "vision",
+      "text": "AutoWeb.pro ist der Einstieg. Dahinter entsteht AUTO DS: ein gemeinsamer Unterbau, der wiederkehrende Abläufe von Betrieben übernimmt. Das ist ein Zielbild, kein heutiges Produkt.",
+      "bausteine": [
+        { "name": "Gemeinsame Auftragsmuster", "text": "Bestellung, Termin, Auftrag, Tour, Kurs und Objekt als wiederverwendbare Grundformen." },
+        { "name": "Freigabe nach Risiko", "text": "Kleine Dinge laufen automatisch, alles Wichtige fragt vorher nach." },
+        { "name": "Protokoll und Notaus", "text": "Jeder Schritt ist nachvollziehbar und lässt sich anhalten." },
+        { "name": "Betriebsleiter per Nachricht", "text": "Fragen und Freigaben dort, wo der Inhaber ohnehin ist." }
+      ]
+    },
+    "weitereBranchen": [
+      { "id": "handwerk",       "name": "Handwerk",           "bild": "assets/img/city-handwerk.webp",   "status": "vision", "muster": ["anfrage", "akte"] },
+      { "id": "praxis",         "name": "Praxis & Gesundheit","bild": "assets/img/city-praxis.webp",     "status": "vision", "muster": ["termin"] },
+      { "id": "hotel",          "name": "Hotel & Pension",    "bild": "assets/img/city-hotel.webp",      "status": "vision", "muster": ["termin", "katalog"] },
+      { "id": "einzelhandel",   "name": "Einzelhandel",       "bild": "assets/img/city-laden.webp",      "status": "vision", "muster": ["katalog", "bestellung"] },
+      { "id": "dienstleistung", "name": "Dienstleistung",     "bild": "assets/img/city-service.webp",    "status": "vision", "muster": ["anfrage", "termin"] }
+    ]
+  }
+}
