@@ -4,10 +4,10 @@ var D=document,H=D.documentElement,gate=D.querySelector('.scene[data-w="0"] .L.g
 var NS='http://www.w3.org/2000/svg';
 var svg=D.createElementNS(NS,'svg');svg.setAttribute('width','0');svg.setAttribute('height','0');svg.setAttribute('aria-hidden','true');svg.style.position='absolute';
 svg.innerHTML='<filter id="fluid" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="n"><animate attributeName="baseFrequency" dur="14s" values="0.012 0.02;0.02 0.012;0.012 0.02" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter>';
-D.body.appendChild(svg);
+
 var p=D.createElement('div');p.className='portal';p.setAttribute('title','Durchs Tor zu AUTO DS');
 p.innerHTML='<div class="pf"><i class="v1"></i><i class="v2"></i><i class="v3"></i></div><b class="core"></b><span class="ptip">Durchs Tor zu AUTO DS</span>';
-for(var i=0;i<14;i++){var s=D.createElement('em');s.style.setProperty('--a',(i*25.7)+'deg');s.style.animationDelay=(-i*.37)+'s';s.style.animationDuration=(2.4+(i%4)*.5)+'s';p.appendChild(s)}
+for(var i=0;i<8;i++){var s=D.createElement('em');s.style.setProperty('--a',(i*25.7)+'deg');s.style.animationDelay=(-i*.37)+'s';s.style.animationDuration=(2.4+(i%4)*.5)+'s';p.appendChild(s)}
 gate.appendChild(p);
 var warp=D.createElement('div');warp.className='warp';warp.innerHTML='<div class="wv"></div><p>AUTO DS</p>';D.body.appendChild(warp);
 function go(x,y){if(H.classList.contains('warping'))return;warp.style.setProperty('--x',x+'px');warp.style.setProperty('--y',y+'px');H.classList.add('warping');

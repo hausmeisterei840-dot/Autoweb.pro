@@ -6,7 +6,7 @@ var I={
   o:[{k:'glashaus',n:'Glasatelier',x:45,y:26,h:'Entwicklung',p:'Saubere, schnelle Websites, für das Handy zuerst gedacht.'},
      {k:'staffelei',n:'Staffelei',x:62,y:44,h:'Design',p:'Ein Auftritt, der zu Ihrem Betrieb passt, statt einer Vorlage von der Stange. Im Atelier können Sie vier Designrichtungen ausprobieren.',a:['atelier','Designrichtungen ausprobieren']},
      {k:'palette',n:'Farbpalette',x:85,y:46,h:'Farben, Logo, Schrift',p:'Farben, Logos, Typografie und Layouts, abgestimmt auf Ihre Marke.'},
-     {k:'farbfall',n:'Farbwasserfall',x:24,y:66,h:'Hosting & Pflege',p:'Wir halten die Seite aktuell: Pflege für 99 € im Monat (Preise vorläufig).',a:['preismarkt','Preise ansehen']}]},
+     {k:'farbfall',n:'Farbwasserfall',x:24,y:66,h:'Hosting & Pflege',p:'Wir halten die Seite aktuell: Pflege für 19 € im Monat (Preise vorläufig).',a:['preismarkt','Preise ansehen']}]},
  buchungen:{t:'Buchungen',img:'img/station.webp',sec:'bahnhof',lede:'Im Buchungsbahnhof fahren Termine pünktlich ab: online buchen, reservieren, bestätigen und erinnern, rund um die Uhr.',
   o:[{k:'uhrenturm',n:'Uhrenturm',x:56,y:10,h:'Verfügbarkeit',p:'Kunden sehen freie Zeiten sofort und buchen ohne Telefon-Pingpong.'},
      {k:'tafel',n:'Abfahrtstafel',x:9,y:26,h:'Mitarbeiterkalender',p:'Alle Termine und Mitarbeiter auf einen Blick.'},

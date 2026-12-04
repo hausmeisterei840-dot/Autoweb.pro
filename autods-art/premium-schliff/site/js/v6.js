@@ -28,8 +28,9 @@ var loaded={};
 function want(i){if(i<0||i>10||loaded[i])return;loaded[i]=1;load(scenes[i])}
 function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
 function clamp(v,a,b){return v<a?a:v>b?b:v}
+var sy=scrollY;
 function G(){
-  var y=scrollY,i=0;for(var k=0;k<secs.length;k++){if(y>=tops[k]-1)i=k}
+  var y=sy,i=0;for(var k=0;k<secs.length;k++){if(y>=tops[k]-1)i=k}
   var f=clamp((y-tops[i])/Math.max(1,hs[i]-(i===secs.length-1?vh:0)),0,1.2);
   return {g:i+Math.min(f,i===secs.length-1?0.65:1),i:i,f:f};
 }
@@ -39,6 +40,7 @@ var last=-1,cur=-1;
 function frame(){
   raf=0;
   mx+=(tmx-mx)*.08;my+=(tmy-my)*.08;
+  var dy=scrollY-sy;sy=Math.abs(dy)<.5||!anim?scrollY:sy+dy*.16;
   var st=G(),g=st.g;
   if(st.i!==cur){cur=st.i;dock.forEach(function(a,k){a.setAttribute('aria-current',k===cur?'true':'false')});want(cur);want(cur+1);want(cur-1);want(cur+2)}
   if(hint)hint.classList.toggle('off',scrollY>vh*.3);
@@ -79,7 +81,7 @@ function frame(){
     var fs=1+ff*ff*1.4+fin*.6,fo=1-ff*.95-fin*.7;
     fgs.forEach(function(e,k){var side=k<2?-1:1;e.style.transform='translate3d('+(side*ff*vw*.25+mx*-28*(k%2?1.2:1))+'px,'+(ff*vh*.2+Math.sin(g*3+k)*10)+'px,0) scale('+fs.toFixed(3)+')';e.style.opacity=clamp(fo,0,1).toFixed(2)});
   }
-  if(Math.abs(tmx-mx)>.002||Math.abs(tmy-my)>.002)req();
+  if(Math.abs(tmx-mx)>.002||Math.abs(tmy-my)>.002||sy!==scrollY)req();
 }
 var raf=0;function req(){if(!raf)raf=requestAnimationFrame(frame)}
 // Staub

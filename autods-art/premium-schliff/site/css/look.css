@@ -311,3 +311,18 @@ h2{font:650 clamp(30px,2.9vw,44px)/1.08 Inter,system-ui,sans-serif;letter-spacin
 .hero-p .ctas{margin-top:12px}
 .trust{margin-top:12px}
 .btn.ghost{background:rgba(8,9,30,.62);color:#fff7e3}
+/* Flüssiger: keine Live-Unschärfe hinter bewegten Dingen, keine teuren Filter in animierten Ebenen */
+.plq,.offer,.trust,.tref a,.refline a,.btn.ghost,.chips li,.tb,.spot span,.dock a span{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.plq{background:rgba(10,11,32,.82)}
+.offer,.trust{background:rgba(8,9,30,.78)}
+.panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:linear-gradient(160deg,rgba(24,26,66,.94),rgba(9,10,32,.92))}
+.hero-p{background:none}
+@media (max-width:760px){.anim .introbox{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(12,14,40,.9)}}
+.dock ol,.top.solid{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.isl{backdrop-filter:none;-webkit-backdrop-filter:none;background:radial-gradient(ellipse at 40% 45%,rgba(40,36,90,.97),rgba(6,7,24,.99) 70%)}
+.spark,.shoot{filter:none}
+.lit{mix-blend-mode:normal;background:radial-gradient(ellipse,rgba(255,200,100,.28),transparent 70%)}
+.ff{box-shadow:none;width:5px;height:5px;background:radial-gradient(circle,#fff6c8 0,rgba(255,220,120,.6) 45%,transparent 70%)}
+.portal .pf{filter:blur(2px)}
+.portal .core{filter:none}
+.title{filter:drop-shadow(0 4px 10px rgba(0,0,0,.85))}
