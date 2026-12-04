@@ -11,11 +11,11 @@ for(var i=0;i<8;i++){var s=D.createElement('em');s.style.setProperty('--a',(i*25
 gate.appendChild(p);
 var warp=D.createElement('div');warp.className='warp';warp.innerHTML='<div class="wv"></div><p>AUTO DS</p>';D.body.appendChild(warp);
 function go(x,y){if(H.classList.contains('warping'))return;warp.style.setProperty('--x',x+'px');warp.style.setProperty('--y',y+'px');H.classList.add('warping');
- var rm=H.classList.contains('rm');setTimeout(function(){location.hash='tor';var t=D.getElementById('tor');if(t)scrollTo(0,t.offsetTop+innerHeight*.2)},rm?50:1100);
+ var rm=H.classList.contains('rm');setTimeout(function(){location.hash='auto-ds'},rm?50:1100);
  setTimeout(function(){H.classList.remove('warping')},rm?400:2300)}
 p.addEventListener('click',function(e){go(e.clientX,e.clientY)});
 // sanftes Mitziehen zur Maus
 p.addEventListener('pointermove',function(e){var r=p.getBoundingClientRect();p.style.setProperty('--px',((e.clientX-r.left)/r.width*100)+'%');p.style.setProperty('--py',((e.clientY-r.top)/r.height*100)+'%')});
 // auch per Tastatur erreichbar: der Knopf im Startbereich
-var hp=D.querySelector('.hero-p .ctas');if(hp){var a=D.createElement('a');a.href='#tor';a.className='sr';a.textContent='Durchs Tor zu AUTO DS';a.addEventListener('click',function(e){e.preventDefault();go(innerWidth/2,innerHeight*.6)});hp.appendChild(a)}
+var hp=D.querySelector('.hero-p .ctas');if(hp){var a=D.createElement('a');a.href='#auto-ds';a.className='sr';a.textContent='Durchs Tor zu AUTO DS';a.addEventListener('click',function(e){e.preventDefault();go(innerWidth/2,innerHeight*.6)});hp.appendChild(a)}
 })();
